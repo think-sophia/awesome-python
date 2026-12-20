@@ -4,6 +4,17 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 **Visit the [website](https://awesome-python.com/) to search and filter projects more easily.**
 
+## Ontology Overlay Status (Pre-execution)
+
+As of 2026-12-20, ontology overlay execution has not started on `master`.
+
+- Prepared model branches from the same baseline: `Python-Repository-ChatGPT`, `Python-Repository-GeminiNeon`, `Python-Repository-GeminiCarbon`, and `Python-Repository-Claude`.
+- No ontology tags are merged into `master` yet.
+- Ontology work is additive and non-destructive: the only write is appending ontology tags in parentheses.
+- Collision rule: if `(ontology #x)` already exists, add a second model-scoped tag `(ID Ontology#x)` instead of replacing any existing tag.
+- Unprefixed `(ontology #x)` is assumed to be the ChatGPT/Copilot baseline namespace.
+- The order of ontology parentheses is not significant.
+
 ## **Sponsors**
 
 - [iPulse AI](https://ipulseai.com?utm_source=awesome-python&utm_medium=sponsorship&utm_campaign=sponsor&utm_content=readme) - Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.

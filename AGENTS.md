@@ -4,6 +4,19 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 [README.md](README.md) is the source of truth for entries, and `website/data/category_intros/` holds the category page intros; `website/` renders both into [awesome-python.com](https://awesome-python.com/).
 
+## Ontology Overlay PR Baseline (Pre-execution)
+
+As of 2026-12-20, ontology overlay execution has not started on `master`.
+
+- Prepared model branches from the same baseline: `Python-Repository-ChatGPT`, `Python-Repository-GeminiNeon`, `Python-Repository-GeminiCarbon`, and `Python-Repository-Claude`.
+- No ontology tags are merged into `master` yet.
+- Ontology PRs are organizational and additive only: do not delete, reword, or reorder existing project content for ontology passes.
+- The only write allowed in ontology passes is appending ontology tags in parentheses.
+- Collision rule: if `(ontology #x)` already exists, append a second model-scoped tag `(ID Ontology#x)`.
+- Unprefixed `(ontology #x)` is assumed to be the ChatGPT/Copilot baseline namespace.
+- Preserve existing ontology tags and IDs: do not remove or renumber them.
+- Parentheses order is not significant.
+
 ## Entry Rules
 
 Apply [CONTRIBUTING.md](CONTRIBUTING.md) (admission, entry format, ordering) whenever adding, removing, or rewording an entry, direct commits included.
