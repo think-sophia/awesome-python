@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://awesome-python.com/schemas/category-pointer-json.schema.json",
+  "title": "Awesome Python category ontology pointers",
+  "type": "object",
+  "required": [
+    "$schema",
+    "repositories",
+    "items"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "const": "https://awesome-python.com/schemas/category-pointer-json.schema.json"
+    },
+    "repositories": {
+      "type": "object",
+      "required": [
+        "origin",
+        "main_public_repo",
+        "branch"
+      ],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "format": "uri"
+        },
+        "main_public_repo": {
+          "type": "string",
+          "format": "uri"
+        },
+        "branch": {
+          "type": "string"
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "item_type",
+          "actual_name",
+          "proposed_name",
+          "functional_definition",
+          "category_ontology_name",
+          "pointers"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "item_type": {
+            "type": "string",
+            "enum": [
+              "group",
+              "section",
+              "subcategory",
+              "entry"
+            ]
+          },
+          "actual_name": {
+            "type": "string"
+          },
+          "proposed_name": {
+            "type": "string"
+          },
+          "functional_definition": {
+            "type": "string"
+          },
+          "category_ontology_name": {
+            "type": "string"
+          },
+          "parent_category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parent_group": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pointers": {
+            "type": "object",
+            "required": [
+              "readme",
+              "main_public_repo",
+              "origin"
+            ],
+            "properties": {
+              "readme": {
+                "type": "object"
+              },
+              "intro": {
+                "type": [
+                  "object",
+                  "null"
+                ]
+              },
+              "main_public_repo": {
+                "type": "string",
+                "format": "uri"
+              },
+              "origin": {
+                "type": "string",
+                "format": "uri"
+              },
+              "website": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
